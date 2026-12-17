@@ -1,0 +1,16 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: #121212;
+  overflow: hidden;
+}
+
+canvas {
+  touch-action: none;
+  display: block;
+  height: 100vh;
+  width: auto;
+}
