@@ -25,10 +25,10 @@ npm install
 npm run build
 ```
 ``` 
-npm cap sync android
+npx cap sync android
 ```
 ``` 
-npm cap open android
+npx cap open android
 ``` 
 Al principio tardará por la compilación, pero tras eso la aplicación se abrirá.
 
