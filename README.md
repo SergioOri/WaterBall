@@ -8,13 +8,12 @@ Controles del juego:
 - **Tocar la pantalla**: Si se toca la pantalla, una de las corrientes se activa, y si la pelota esta sobre dicho lugar, se eleva.
 
 ## Requisitos
-
-- Se ha probado en la última versión de **Windows 10**. Para usar el proyecto se necesita:
-- **Node.js**: Versión 18 o superior y npm. Para comprobar si tiene el programa en su ordenador en la terminal del ordenador escriba “node --version” y “npm --version”.
-- **Rust**: Es necesario instalarlo desde su página web (https://rust-lang.org/es/) . Para comprobarlo requiere escribir “rustc --version” y “cargo --version”.
-- **Microsoft C++ Build Tools**: Al instalarlo se requiere seleccionar la casilla “Desarrollo para el escritorio con C++”. Rust lo requiere.
-- **WebView2**: Está incluido en los sistemas Windows 10/11.
-- Se requiere internet (el primer inicio)
+Se ha probado en la última versión de **Windows 10**. Para usar el proyecto se necesita:
+- **Node.js**: Versión 24.22.1, mientras que npm es versión 11.19.1. Para comprobar si tiene el programa en su ordenador en la terminal del ordenador escriba “node --version” y “npm --version”.
+- **Capacitor.js**: Versión 9.1.0. Para comprobarlo requiere escribir “npx cap --version” en el directorio de la aplicación.
+- **Vite.js**: Versión 8.4.1.
+- **Android Studio**: Versión Android Studio Rabbit 2 | 2026.2.2 Patch 3.
+- Se requiere internet (en el caso de emplear Depuración inalambrica)
 
 ## Instalación y ejecución
 En la carpeta del proyecto, con la terminal hay que escribir:
